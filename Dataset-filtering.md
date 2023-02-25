@@ -18,3 +18,20 @@ The symbols we implement are:
 * index (If some datasets are correlated, this enumerates them)
 
 
+# Example
+
+Here we filter datasets to test a modification of a kNN algorithm
+
+`
+    condition= ~index    #remove correlated datasets
+    & number_of_features<100    #kNN is susceptible to the curse of dimensionality, so its more interesting to compare it when the number of features is low
+    & number_of_samples<1000    #kNN gets slow when we use to many training samples
+    & ~categorical    #remove all categorical datasets
+
+    print("Found",len(condition),"Datasets")
+
+
+`
+
+
+

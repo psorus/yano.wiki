@@ -23,12 +23,6 @@ Good research requires good statistics. And to get meaningful insights, you need
         ...
 `
 
-# Next Steps
-
-Dataset filtering
-Processing functions
-Philosophy
-
 
 
 

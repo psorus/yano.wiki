@@ -17,6 +17,8 @@ The symbols we implement are:
 * numeric (The number of numeric features)
 * index (If some datasets are correlated, this enumerates them)
 
+We add an index variable, for those datasets that are correlated (For example mnist with different numbers considered normal). By demanding that this variable is zero, it allows to filter out correlated datasets. This can be useful, as correlated datasets don't provide much new information.
+
 
 # Example
 
